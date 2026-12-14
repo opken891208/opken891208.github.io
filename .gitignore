@@ -1,0 +1,50 @@
+# ── 不公開的資料夾 ──
+raw/
+wiki/
+
+# ── 草稿、日記 ──
+草稿/
+drafts/
+日記/
+journal/
+diary/
+content/草稿/
+content/日記/
+content/drafts/
+content/journal/
+*.draft.md
+
+# ── Obsidian 個人設定 ──
+.obsidian/
+.trash/
+
+# ── 金鑰與機密 ──
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.token
+secrets/
+secret*.*
+credentials*.*
+
+# ── 建置與系統檔 ──
+node_modules/
+public/
+.quartz-cache/
+.DS_Store
+Thumbs.db
+
+# ── 輸出的 PDF 與本機安裝腳本 ──
+輸出/
+_setup/
+
+# ── 筆記庫根目錄的個人筆記與 Quartz 範例文件（不公開）──
+/歡迎.md
+/建立連結.md
+/未命名*
+/docs/
