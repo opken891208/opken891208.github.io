@@ -28,3 +28,6 @@ Obsidian、Git、GitHub（Actions、Pages）、Quartz v5、Node.js。
 - 一個 commit 只做一件事，說明用中文寫清楚改了什麼、為什麼改。
 - 改壞了用 `git revert` 退回，不刪除歷史紀錄。
 - 推送前先執行 `node scripts/publish-check.mjs`，錯誤必須為 0。
+
+
+最後更新：2026-12-16（在 GitHub 網頁編輯測試）
