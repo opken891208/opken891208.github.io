@@ -33,6 +33,16 @@ jobs:
         run: npx quartz plugin install
       - name: 發文檢查（有錯誤就停止）
         run: node scripts/publish-check.mjs
+      - name: 依倉庫名稱設定網站網址
+        # 個人站（xxx.github.io）網址不含路徑；其他倉庫（如 study-blog）網址要加上 /倉庫名
+        run: |
+          REPO="${GITHUB_REPOSITORY#*/}"
+          case "$REPO" in
+            *.github.io) BASE="$REPO" ;;
+            *) BASE="${GITHUB_REPOSITORY_OWNER}.github.io/${REPO}" ;;
+          esac
+          sed -i "s|^\( *baseUrl:\).*|\1 ${BASE}|" quartz.config.yaml
+          grep -n "baseUrl" quartz.config.yaml
       - name: Build Quartz
         run: npx quartz build
       - name: Upload artifact
