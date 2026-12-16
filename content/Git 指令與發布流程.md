@@ -2,7 +2,7 @@
 title: Git 指令與發布流程
 date: 2026-12-14
 draft: false
-tags: [git, github-pages, obsidian, quartz, 課堂筆記]
+tags: [git, github-pages, obsidian, quartz, 網工班筆記]
 summary: 整理 Lab2 白板：用 Git 指令把本機文章上傳到 GitHub，再用 Quartz 與 GitHub Pages 變成網站。
 ---
 
